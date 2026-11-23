@@ -6,6 +6,7 @@
     const controls = hero.querySelector('.bahmas-hero-controls');
     const pause  = controls ? controls.querySelector('.bahmas-hero-pause')  : null;
     const status = hero.querySelector('.bahmas-hero-status');
+    const caption = hero.querySelector('.bahmas-hero-caption');
     const names = [...hero.querySelectorAll('[data-slide-name]')].map(slide => slide.dataset.slideName);
     let userPaused = preference.matches;
     let focused = false;
@@ -42,6 +43,7 @@
       }
     }
     function updateCurrent() {
+      if (caption) caption.textContent = `${String(slider.realIndex + 1).padStart(2, '0')} / ${names[slider.realIndex]}`;
       const bullets = (paginationEl || controls)?.querySelectorAll('.swiper-pagination-bullet');
       bullets?.forEach((bullet, index) => {
         if (index === slider.realIndex) bullet.setAttribute('aria-current', 'true');
