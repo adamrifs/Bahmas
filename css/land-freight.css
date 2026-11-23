@@ -1,0 +1,8 @@
+/* Truck-image CTA; service layouts share the Air and Sea Freight template. */
+.bahmas-land-page .land-cta { position: relative; background: #0b2038; }
+.land-cta-image, .land-cta::before { position: absolute; inset: 0; width: 100%; height: 100%; }
+.land-cta-image { object-fit: cover; object-position: center; }
+.land-cta::before { content: ''; z-index: 1; background: rgba(5, 25, 48, .85); }
+.land-cta > .container { position: relative; z-index: 2; }
+.bahmas-land-page .land-cta p { color: rgba(255, 255, 255, .9); }
+.land-cta .btn-main:focus-visible { outline-color: #fff; }
