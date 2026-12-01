@@ -1,7 +1,7 @@
 :root {
-  --primary-color: #DC0000;
-  --primary-color-hover: #AD0000;
-  --primary-color-rgb: 220, 0, 0;
-  --secondary-color: #DC0000;
+  --secondary-color: #dc0000;
   --secondary-color-rgb: 220, 0, 0;
+  --primary-color: var(--secondary-color);
+  --primary-color-hover: var(--primary-color);
+  --primary-color-rgb: var(--secondary-color-rgb);
 }

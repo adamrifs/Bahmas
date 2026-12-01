@@ -36,7 +36,7 @@
 }
 .bahmas-hero-controls > button:hover { background: var(--primary-color); border-color: var(--primary-color); }
 .bahmas-hero-controls .bahmas-hero-pause { font-size: 13px; }
-.bahmas-hero-slide-info { display: flex; align-items: center; gap: 14px; margin-top: 18px; }
+.bahmas-hero-slide-info { display: flex; align-items: center; gap: 14px; }
 .bahmas-hero-slide-info > .bahmas-hero-pagination { flex: none; position: static; display: flex; align-items: center; width: auto; }
 .bahmas-hero-caption { color: #c6d5df; font-size: 13px; }
 .bahmas-hero-pagination .swiper-pagination-bullet {
@@ -51,13 +51,12 @@
 .bahmas-hero::before {
     content: "";
     z-index: 1;
-    background: linear-gradient(0deg, rgba(2, 21, 35, .85), transparent 30%),
-        linear-gradient(90deg, rgba(2, 22, 37, .96), rgba(2, 27, 46, .83) 42%, rgba(2, 29, 48, .48) 76%);
+    background: linear-gradient(0deg, rgba(2, 21, 35, .67), transparent 30%),
+        linear-gradient(90deg, rgba(2, 22, 37, .81), rgba(2, 27, 46, .65) 42%, rgba(2, 29, 48, .24) 76%);
 }
 .bahmas-hero > .container { max-width: 1152px; }
 .bahmas-hero-copy {
-    padding: clamp(128px, 10.3vw, 156px) 0 32px;
-    max-width: 640px;
+    padding: clamp(100px, 9vw, 136px) 0 28px;
     text-align: left;
 }
 .bahmas-hero-copy .bahmas-hero-eyebrow {
@@ -79,38 +78,14 @@
     background: var(--primary-color);
 }
 .bahmas-hero-copy h1 {
-    margin: 0;
+    margin: 0 0 20px;
     color: #fff;
-    font-size: clamp(58px, 6.4vw, 92px);
-    font-weight: 800;
-    line-height: 1;
-    letter-spacing: -.045em;
+    font-size: clamp(36px, 5vw, 68px);
+    font-weight: 700;
+    line-height: 1.04;
+    letter-spacing: -.04em;
 }
-.bahmas-hero-dot, .bahmas-hero-company-line small { color: #ff403b; }
-.bahmas-hero-company-line {
-    display: block;
-    margin-top: 4px;
-    font-size: clamp(24px, 3vw, 40px);
-    font-weight: 500;
-    line-height: 1.2;
-    letter-spacing: -.025em;
-}
-.bahmas-hero-company-line small { font-size: .58em; font-weight: 700; letter-spacing: .12em; }
-.bahmas-hero-copy h1::after {
-    content: "";
-    display: block;
-    width: min(100%, 420px);
-    height: 2px;
-    margin: 18px 0 24px;
-    background: linear-gradient(to right, var(--primary-color) 16%, rgba(255,255,255,.22) 16%);
-}
-.bahmas-hero-copy .bahmas-hero-tagline {
-    margin: 0 0 12px;
-    color: #fff;
-    font: 600 clamp(21px, 2.1vw, 29px)/1.25 var(--heading-font);
-    letter-spacing: -.025em;
-    text-wrap: balance;
-}
+.bahmas-hero-copy h1 span { display: block; }
 .bahmas-hero-copy .bahmas-hero-description {
     max-width: 530px;
     margin: 0 0 30px;
@@ -118,6 +93,7 @@
     font-size: 15px;
     line-height: 1.75;
 }
+.bahmas-hero-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
 .bahmas-hero-actions { display: flex; flex-wrap: wrap; gap: 14px; }
 .bahmas-hero-actions .btn-main { border-radius: 999px; }
 .bahmas-hero-actions a.btn-main.btn-line {
@@ -132,7 +108,7 @@
     grid-template-columns: repeat(5, minmax(0, 1fr));
     gap: 24px;
     list-style: none;
-    align-items: center;
+    align-items: start;
     padding: 28px 0 40px;
     margin: 0;
     background: linear-gradient(to right, var(--primary-color) 44px, rgba(255,255,255,.24) 44px) top left / 100% 1px no-repeat;
@@ -420,6 +396,15 @@
     .bahmas-why .bahmas-feature { gap: 20px; }
     .bahmas-why .bahmas-feature-icon { flex-basis: 64px; height: 64px; border-radius: 16px; }
 }
+@media (min-width: 992px) {
+    .bahmas-home .bahmas-hero {
+        display: flex;
+        flex-direction: column;
+        min-height: min(800px, calc(100svh - 32px));
+    }
+    .bahmas-hero > .container { flex: 1; display: flex; flex-direction: column; }
+    .bahmas-hero-copy { margin-block: auto; }
+}
 @media (min-width: 768px) and (max-width: 1199px) {
     .bahmas-home main > section > .container { padding-right: 24px; padding-left: 24px; }
 }
@@ -438,14 +423,15 @@
         padding-top: 0;
     }
     .bahmas-home .bahmas-hero .container { width: 100%; }
-    .bahmas-hero-copy { padding: 80px 0; max-width: 100%; }
+    .bahmas-hero-copy { padding: 80px 0 24px; }
     .bahmas-hero-highlights { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
     .bahmas-highlight-card { height: 400px; }
     .bahmas-home section:not(.bahmas-hero):not(.p-0) { padding: 70px 0; }
 }
 @media (max-width: 767px) {
     .bahmas-hero .container { padding-right: 24px; padding-left: 24px; }
-    .bahmas-hero-copy { padding: 72px 0 60px; }
+    .bahmas-hero-copy { padding: 72px 0 16px; }
+    .bahmas-hero-toolbar { flex-direction: column; align-items: stretch; gap: 8px; }
     .bahmas-hero-actions .btn-main { width: 100%; padding: 12px 26px; font-size: 14px; }
     .bahmas-hero-highlights { display: none; }
     .bahmas-highlight-card { height: 380px; }
