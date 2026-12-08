@@ -62,6 +62,7 @@
         }
         document.dispatchEvent(new Event('bahmas:ready'));
     } catch (error) {
+        document.getElementById('de-loader')?.remove();
         console.error('Unable to initialize shared page components.', error);
     }
 })();

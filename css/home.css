@@ -15,7 +15,16 @@
     border-radius: var(--rounded-1, 20px) !important;
     overflow: hidden;
 }
-.bahmas-hero-image, .bahmas-hero::before {
+.bahmas-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    background: linear-gradient(0deg, rgba(0, 0, 0, .16), transparent 25%),
+        linear-gradient(90deg, rgba(0, 0, 0, .38), rgba(0, 0, 0, .29) 45%, rgba(0, 0, 0, .08) 85%);
+}
+.bahmas-hero-image {
     position: absolute;
     inset: 0;
     width: 100%;
@@ -48,12 +57,6 @@
     transition: width 240ms ease, background-color 240ms ease;
 }
 .bahmas-hero-pagination .swiper-pagination-bullet-active::before { width: 22px; background: var(--primary-color); }
-.bahmas-hero::before {
-    content: "";
-    z-index: 1;
-    background: linear-gradient(0deg, rgba(2, 21, 35, .67), transparent 30%),
-        linear-gradient(90deg, rgba(2, 22, 37, .81), rgba(2, 27, 46, .65) 42%, rgba(2, 29, 48, .24) 76%);
-}
 .bahmas-hero > .container { max-width: 1152px; }
 .bahmas-hero-copy {
     padding: clamp(100px, 9vw, 136px) 0 28px;
