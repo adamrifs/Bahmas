@@ -39,8 +39,8 @@
 
         const scriptsToLoad = [
             'js/plugins.js',
-            'js/designesia.js',
-            'js/scroll.js'
+            'js/designesia.js?v=20261208-3',
+            'js/scroll.js?v=20261208'
         ];
 
         // Only load Swiper slider scripts on pages that actually feature a swiper slider

@@ -13625,6 +13625,15 @@ body a.btn-main.btn-line:hover { background: var(--primary-color-hover); border-
 /* Keep content images within their columns; background images retain their section sizing. */
 #content img { max-width: 100%; }
 
+/* Give the desktop navigation room inside the banner at tablet widths. */
+@media (min-width: 993px) and (max-width: 1199px) {
+  header:not(.header-mobile) > .container { padding-left: 24px; padding-right: 24px; }
+  header:not(.header-mobile) .bahmas-brand .bahmas-brand-icon { width: 56px; transform: translateY(-6px); }
+  header:not(.header-mobile) .bahmas-brand .bahmas-brand-name { width: 164px; }
+  header:not(.header-mobile) #mainmenu > li { margin-right: 16px; }
+  header:not(.header-mobile) #mainmenu > li:last-child { margin-right: 0; }
+}
+
 /* Translucent charcoal mobile navigation. */
 @media (max-width: 993px) {
   header.header-mobile {

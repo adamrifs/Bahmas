@@ -18,7 +18,7 @@ body header {
 }
 
 /* ── Desktop header: keep transparent on scroll, no white background ── */
-@media (min-width: 992px) {
+@media (min-width: 993px) {
     header.transparent,
     header.transparent.smaller,
     header.header-static,

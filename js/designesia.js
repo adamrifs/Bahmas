@@ -186,7 +186,7 @@
                  jQuery("#menu-btn").show();
              }
          });
-         enquire.register("screen and (max-width: 993px)", {
+         enquire.register("screen and (max-width: 992px)", {
              match: function() {
                  $('header').addClass("header-mobile");
 				 var body = jQuery('body');

@@ -7,7 +7,7 @@
  *
  * This file adds only the enhancements that designesia.js does
  * NOT cover for this site:
- *   1. Subtle parallax on hero & CTA background images
+ *   1. Subtle parallax on the CTA background image
  *   2. Staggered scroll-reveal for the hero highlights strip
  *      and the CTA copy block (excluded from motion.js)
  *
@@ -16,13 +16,12 @@
 (() => {
   'use strict';
 
-  /* ── 1. Parallax on hero & CTA background images ────────── */
+  /* ── 1. Parallax on the CTA background image ───────────── */
   function initParallax() {
     const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
     if (reduced.matches) return;
 
     const targets = [
-      { sel: '.bahmas-hero-image',   speed: 0.25 },
       { sel: '.bahmas-quote-image',  speed: 0.20 },
     ];
 
